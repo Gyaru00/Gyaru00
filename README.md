@@ -1,4 +1,4 @@
-<img width="735" height="510" alt="image" src="https://cdn.discordapp.com/attachments/1392463376986144828/1430562755215360212/0fb93cb557a5c938af99ea78b6eba366.jpg?ex=68fa3ae3&is=68f8e963&hm=89988a21c8d27a78bcb4a91f6c13fe6016442088581db5107be5d35441b023f7&" />
+<img width="735" height="510" alt="image" src="https://cdn.discordapp.com/attachments/1392463376986144828/1430562755215360212/0fb93cb557a5c938af99ea78b6eba366.jpg?ex=68fa3ae3&is=68f8e963&hm=89988a21c8d27a78bcb4a91f6c13fe6016442088581db5107be5d35441b023f7&" /> G-gyaruo kun... ><
 
 <!--
 **Gyaru00/Gyaru00** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
